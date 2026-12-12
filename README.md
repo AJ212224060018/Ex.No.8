@@ -1,6 +1,6 @@
 # Ex.No.8 – Reproducing an Image Using Prompts for Image Generation
-## NAME: Rithika N
-## REG NO: 212223230172
+## NAME: Anal Johny W R
+## REG NO: 212224060018
 
 ## Aim:
 
